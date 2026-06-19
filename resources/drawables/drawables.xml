@@ -1,0 +1,5 @@
+<drawables>
+    <!-- Launcher icon displayed in the watch face picker -->
+    <!-- Replace launcher_icon.png with your custom icon (40x40 px recommended) -->
+    <bitmap id="LauncherIcon" filename="launcher_icon.png"/>
+</drawables>

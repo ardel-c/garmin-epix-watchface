@@ -1,0 +1,13 @@
+<strings>
+    <string id="AppName">Pulse</string>
+    <string id="AccentColorTitle">Accent Color</string>
+    <string id="ColorCyan">Cyan</string>
+    <string id="ColorOrange">Orange</string>
+    <string id="ColorPurple">Purple</string>
+    <string id="ColorGreen">Green</string>
+    <string id="ColorRed">Red</string>
+    <string id="ColorWhite">White</string>
+    <string id="ColorBlue">Blue</string>
+    <string id="ColorNavyBlue">Navy Blue</string>
+    <string id="ColorYellow">Yellow</string>
+</strings>

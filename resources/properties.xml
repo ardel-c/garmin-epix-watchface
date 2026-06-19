@@ -1,0 +1,5 @@
+<properties>
+    <!-- Accent color used for labels, progress bars, and highlights -->
+    <!-- Default: Blue (0x448AFF) -->
+    <property id="AccentColor" type="number">0x448AFF</property>
+</properties>

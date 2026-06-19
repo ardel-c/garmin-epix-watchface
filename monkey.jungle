@@ -1,0 +1,2 @@
+# Garmin Connect IQ build configuration
+project.manifest = manifest.xml
